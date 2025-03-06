@@ -2,7 +2,7 @@
 // You can import this data from anywhere in your site by using the `import` keyword.
 
 export const SITE_TITLE = "My Global Perspectives Blog";
-export const SITE_DESCRIPTION = "Add here a brief description of who you are, your career ambitions, what you want to get out of the course.";
+export const SITE_DESCRIPTION = "Hello World!";
 export const MY_NAME = "Keya Datta";
 
 // setup in astro.config.mjs
