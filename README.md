@@ -1,54 +1,65 @@
-# Blogster
+# Global Perspectives Blog
 
-### This has been stripped down for the global perspectives module.
+Welcome to the **Global Perspectives Blog**, a minimal, fast-loading site built with Astro and Markdoc. Created by **Keya Datta**, this blog serves as a platform for critical reflection and creative inquiry at the intersection of computing, design, and speculative futures.
 
-Theme: **minimal**
+---
 
-Blogster is a collection of beautiful, accessible and performant blog templates built with [Astro](https://astro.build) and [Markdoc](https://markdoc.dev).
+## Blog Overview
 
-Check out the demo here - [Blogster minimal template](https://blogster-minimal.netlify.app).
+- **Title:** Global Perspectives Blog  
+- **Author:** Keya Datta  
+- **Theme:** Minimal (based on Blogster)
 
-## Minimal Template
+This blog explores how emerging technologies shape our world — and how we might shape them in return. It focuses on systems thinking, speculative design, and creative computing, featuring content ranging from generative AI and quantum logic to shape-changing interfaces and adaptive healthcare systems.
 
-A light weight theme built with plain old HTML and CSS. No external fonts or icons. Zero JavaScript. You get a full functional nice looking blog that loads super fast.
+---
 
-- **Lean**. No external fonts or icons. Zero JavaScript. Zero Runtime. Only ~6kB.
-- **Fast**. Fast by default. Astro websites are engineered to be fast and load before you could blink, even when not cached.
-- **Dark mode**. All themes have light/dark mode built-in.
-- **Mobile first**. Responsive and loads fast in all devices.
-- **Accessible**. A well thought out semantic and accessible content.
-- **Perfect lighthouse score.** 100 across the board.
-- **Easy content authoring**. Author content using markdown (`.md`) from your code editor or directly in GitHub.
-- **Extended markdown with [Markdoc](https://markdoc.dev).** Type-safe custom components like YouTube embed, Twitter embed (or anything you want really) in your markdown (`.md`) files.
-- **RSS feed**. Your blog has an RSS feed setup that can be accessed at `/rss.xml`.
-- **SEO**. All pages are setup with all the SEO you might need.
+## Topics Include
 
-## How do I add content?
+- Speculative and ethical technology  
+- Human-computer interaction  
+- Creative tools and prototyping  
+- Narrative systems and emotional design  
+- Research-informed critical perspectives  
 
-All the content is written in markdown (.md) and grouped as `blog` or `projects` in the `content` directory. All the default markdown syntax will work. You also have a few example custom markdown elements like _YouTube embed_, _Twitter embed_, etc. You can create your own custom components too in two easy steps.
+All posts are written in Markdown and rendered using extended Markdoc syntax, allowing for flexible formatting, media embedding, and custom components.
 
-1. Add a markdoc config. Check out the markdoc config in [src/lib/markdoc/config.ts](src/lib/markdoc/config.ts) to learn how to add custom components.
-2. Add a component to render your custom component. Check out the Renderer in [src/components/Renderer.astro](src/components/Renderer.astro).
+---
 
-## How do I make it my blog?
+## How to Launch the Blog Locally
 
-Easy.
+To run the blog on your local machine:
 
-- All content is static and everything is straight forward. Change whatever you need to change.
-- Delete or update the content in `content/{content-group}`. `content-group` could be `blog`, `projects` or `anything`.
-- (Optional) If you need more content types like _Notes_, just create a new dir in `content` and add a new frontmatter validator like [src/lib/markdoc/blog/frontmatter](src/lib/markdoc/blog/frontmatter).
+1. Clone the repository or download the source code.
+2. Open your terminal and navigate to the project root.
+3. Run the following commands:
 
-## How do I deploy?
+    ```bash
+    npm install
+    npm run dev
+    ```
 
-`yarn build` will generate a static website in `dist` dir. You can host it with any static hosting. If you need a recommendation, check out [Netlify](netlify.com).
+4. Once the development server starts, click the local preview link shown in the terminal to open the blog in your browser.
 
-## Credit
+> **Note:** Make sure you have Node.js and npm installed before running the commands.
 
-Thanks to other templates that inspired this theme.
+---
 
-- [Official Astro Blog template](https://github.com/withastro/astro/tree/main/examples/blog)
-- [Bear Blog](https://github.com/HermanMartinus/bearblog/).
+## Features
 
-## License
+- Pure HTML and CSS — no JavaScript runtime
+- Extremely lightweight (~6kB)
+- Fully responsive and mobile-first design
+- Built-in dark and light modes
+- Semantic and accessible markup
+- SEO-ready with RSS feed support
+- Markdown-based content using extended Markdoc components
 
-MIT © [Dinesh Pandiyan](https://github.com/flexdinesh)
+---
+
+## Notes
+
+- **CAIDS Lecture Post:** An additional post titled *CAIDS* remains in the content list despite removal attempts. It appears to be cached or indexed internally and does not affect performance.
+- **Favicon:** A custom favicon was added experimentally but does not currently display. This has no effect on functionality or loading speed.
+
+---
